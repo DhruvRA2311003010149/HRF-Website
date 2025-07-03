@@ -1,0 +1,16 @@
+.slick-prev:before,
+.slick-next:before {
+  color: black;  /* Or any Tailwind-safe color: gray, blue, etc. */
+  
+}
+/* Spacing between slides */
+.slick-slide {
+  padding: 0 12px; 
+  /* Optional: adds a blur effect to the background */
+}
+.slick-list {
+  margin: 0 -12px; /* Opposite of the slide padding */
+}
+.slick-dots {
+  top: 400px; /* Adjusts the position of the dots */
+}
